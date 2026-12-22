@@ -16,7 +16,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');</script>
 <meta name="description" content="YURI — รายงานสแกนหุ้น US ประจำรอบ (เครื่องมือช่วยคิด ไม่ใช่คำแนะนำการลงทุน)">
-<title>YURI — 18 ธ.ค. 2026</title>
+<title>YURI — 22 ธ.ค. 2026</title>
 <style>*{box-sizing:border-box}html,body{margin:0;padding:0}img{max-width:100%}</style>
 </head>
 <body>
@@ -116,6 +116,7 @@
   .tk.wait{border-left-color:var(--wait)}
   .tk.stop{border-left-color:var(--avoid)}
   .tk.hold{border-left-color:var(--hold)}
+  .tk.buy{border-left-color:var(--buy)}
   .tkhead{display:flex;align-items:baseline;gap:.6rem;flex-wrap:wrap}
   .tick{font-family:var(--mono);font-size:1.12rem;font-weight:700}
   .lots{font-size:.82rem;font-weight:700;color:var(--buy);background:var(--buy-soft);
@@ -123,6 +124,7 @@
   .tk.wait .lots{color:var(--wait);background:var(--wait-soft)}
   .tk.stop .lots{color:var(--avoid);background:var(--avoid-soft)}
   .tk.hold .lots{color:var(--hold);background:var(--hold-soft)}
+  .tk.buy .lots{color:var(--buy);background:var(--buy-soft)}
   .px{margin-left:auto;font-family:var(--mono);font-size:.92rem;font-weight:600;
       font-variant-numeric:tabular-nums}
   .why{font-size:.88rem;color:var(--ink-2);margin:0;line-height:1.55}
@@ -198,35 +200,32 @@
 <div class="mastwrap">
   <button class="themebtn" id="tt" aria-label="สลับโหมดสว่าง/มืด">◐</button>
   <header class="mast">
-    <div class="kicker">Yuri Algorithm · รอบประจำ ศุกร์</div>
-    <h1>🚫 รอบนี้ไม่ซื้ออะไร · ตลาดเด้งแรง (ชิปนำ) ทั้งกระดานติดห้ามไล่ · 🪙 VICI ยังถูกจริง รอวันแดง</h1>
-    <div class="stamp">18 ธ.ค. 2026 (ศุกร์) 21:01 น. ไทย · NY 09:01 ET ก่อนตลาดเปิด (ราคาปิด 17 ธ.ค.) · เครื่องมือช่วยคิด ไม่ใช่คำแนะนำการลงทุน</div>
+    <div class="kicker">Yuri Algorithm · รอบประจำ อังคาร</div>
+    <h1>✅ VICI ไม้ก้ำกึ่ง (×0.46 ของไม้ปกติ) · หุ้นโตไม่ซื้อ — GOOGL ยังแพง 1.25 เท่าของมูลค่าฐาน</h1>
+    <div class="stamp">22 ธ.ค. 2026 (อังคาร) 21:01 น. ไทย · NY 09:01 ET ก่อนตลาดเปิด (ราคาปิด 21 ธ.ค.) · เครื่องมือช่วยคิด ไม่ใช่คำแนะนำการลงทุน</div>
   </header>
 </div>
 
-<div class="call warn">⚠️ <strong>ทำไมไม่ซื้อทั้งที่ engine ให้ไม้</strong><br>
-• <strong>MELI ×0.32</strong> ของไม้ปกติ — ราคา 1,445 = <strong>1.33 เท่าของมูลค่าฐาน</strong> (1,091) · thesis watch (มาร์จิ้นยังต่ำ)<br>
-• ตามบทเรียน 13 ต.ค.: ไม่ถือของแพงแม้ไม้เล็ก → ข้าม<br>
-• <strong>GOOGL · MSFT · ASML หลุดป้าย</strong> (รอบก่อนได้ไม้) — แท่ง 17 ธ.ค. วิ่งขึ้นปิดใกล้ไฮ = ห้ามไล่ · และแพงกว่ามูลค่าฐานทั้งสาม (1.21x / 1.33x / 2.41x)<br>
-• งบเดือน ธ.ค. เหลือ 3 ไม้ · Trade Input ไม่มีรายการใหม่ → ถือเงินสด/SGOV</div>
-
-<div class="call">🪙 <strong>VICI 23.60 — ตัวเดียวบนกระดานสหรัฐที่ถูกจริง</strong><br>
+<div class="call">🪙 <strong>VICI 23.52 — ตัวเดียวบนกระดานสหรัฐที่ถูกจริง และวันนี้ไม่ติดห้ามไล่แล้ว</strong><br>
 • ถูกกว่ามูลค่า <strong>33% แบบทน</strong> (0.74x · NAV 34.65) · ปันผล ~7.8% · P/AFFO 9.6<br>
-• ลงมา −2% ในสามวัน แต่แท่งล่าสุดปิดใกล้ไฮของวัน → ติดห้ามไล่ · <strong>ตั้ง limit รอวันแดง/เปิดย่อ</strong> แล้วเลนปันผลจะเปิดเอง<br>
-• นายท่านตัดสินใจเอง</div>
+• แท่ง 21 ธ.ค. ขึ้นแต่คาย (ไม่ใช่วิ่งปิดใกล้ไฮ) → ผ่านยามห้ามไล่ · ไม้ <strong>×0.46 ของไม้ปกติ</strong> (conviction MED · Q 72 ต่ำกว่าเกณฑ์เลนปันผล 75 · ห้องเพดาน)<br>
+• ซื้อวันแดง/เปิดย่อดีกว่า · นายท่านตัดสินใจเอง</div>
 
-<div class="call warn">📈 <strong>ตลาดเด้งแรง 14→17 ธ.ค.</strong> — ขึ้น 23 จาก 41 ตัว · ค่ากลาง +1.3% · <strong>ชิปนำ</strong>: MRVL +19.8% · COHR +14% · AVGO +11.8% · NVDA +11.4% · TSM +10.5% · ฝั่งตั้งรับลง: PFE −7% · RTX −4.2% · VOO กลับมาใต้ MA200 แค่ 2.0% (จาก 4.9%)</div>
+<div class="call warn">⚠️ <strong>ทำไมไม่ซื้อ GOOGL ทั้งที่ engine ให้ไม้</strong><br>
+• engine ให้ <strong>×0.29</strong> ของไม้ปกติ — แต่ราคา 290 = <strong>1.25 เท่าของมูลค่าฐาน</strong> (231) · thesis watch (FCF ติดลบจาก capex)<br>
+• ตามบทเรียน 13 ต.ค.: ไม่ถือของแพงแม้ไม้เล็ก → ข้าม<br>
+• เพราะ GOOGL ได้ไม้ engine เลยนับ VICI เป็นแค่ "ตัวเทียบ" · Yuri ยก VICI ขึ้นเพราะเป็นตัวที่ถูกจริง · งบเดือน ธ.ค. เหลือ 3 ไม้ · Trade Input ไม่มีรายการใหม่</div>
 
 <section>
   <h2>ตัวที่ควรดู</h2>
   <div class="rule"></div>
   <div class="tickets">
-<div class="tk hold"><div class="tkhead"><span class="tkr">VICI <span class="px">23.60</span></span><span class="lots">⏳ รอวันแดง</span></div><div class="why">ถูกแบบทน 33% · ปันผล ~7.8% · Q 72 · conviction MED · ติดแค่ห้ามไล่</div></div>
-<div class="tk stop"><div class="tkhead"><span class="tkr">MELI <span class="px">1,445.32</span></span><span class="lots">⚠️ engine ×0.32 · ข้าม</span></div><div class="why">1.33x FV ฐาน · thesis watch · <strong>เก็บจริง:</strong> ≤ ~1,091</div></div>
-<div class="tk stop"><div class="tkhead"><span class="tkr">MSFT <span class="px">439.20</span></span><span class="lots">🚫 ไม่ซื้อ</span></div><div class="why">1.33x FV ฐาน · กลับขึ้นเหนือ Bull 424.64 · วิ่งขึ้นปิดใกล้ไฮ · <strong>จับตา:</strong> ≤ ~412 (+5pp · −6.3%)</div></div>
-<div class="tk stop"><div class="tkhead"><span class="tkr">GOOGL <span class="px">279.92</span></span><span class="lots">🚫 ไม่ซื้อ</span></div><div class="why">1.21x FV ฐาน · thesis watch (FCF ติดลบจาก capex) · วิ่งขึ้นปิดใกล้ไฮ · <strong>เก็บจริง:</strong> ≤ ~231</div></div>
-<div class="tk stop"><div class="tkhead"><span class="tkr">NVDA <span class="px">137.77</span></span><span class="lots">🔴 หยุดเติม · ไม่ขาย</span></div><div class="why">เด้ง +11% ตามกลุ่มชิป · 0.59x FV ฐาน · ยังไม่มีผลสอบบอร์ด · <strong>รอ:</strong> ผลสอบสะอาด + แก้จุดอ่อนการควบคุมภายใน</div></div>
-<div class="tk wait"><div class="tkhead"><span class="tkr">SCHG <span class="px">32.68</span></span><span class="lots">⏳ บันไดขั้น 1/3</span></div><div class="why">ใต้ MA200 แค่ 2.7% (จาก 7.0%) · <strong>ขั้น 2:</strong> 30.25 (−7.4%)</div></div>
+<div class="tk buy"><div class="tkhead"><span class="tkr">VICI <span class="px">23.52</span></span><span class="lots">✅ ×0.46 ไม้</span></div><div class="why">ถูกแบบทน 33% · ปันผล ~7.8% · ไม่ติดห้ามไล่ · <strong>ดีสุด:</strong> วันแดง/เปิดย่อ</div></div>
+<div class="tk stop"><div class="tkhead"><span class="tkr">GOOGL <span class="px">290.16</span></span><span class="lots">⚠️ engine ×0.29 · ข้าม</span></div><div class="why">1.25x FV ฐาน · thesis watch · <strong>เก็บจริง:</strong> ≤ ~231</div></div>
+<div class="tk wait"><div class="tkhead"><span class="tkr">UNH <span class="px">348.73</span></span><span class="lots">⏳ รอ</span></div><div class="why">ราคาใกล้มูลค่า (ยังไม่ถูกชัด) · วิ่งขึ้นปิดใกล้ไฮ · <strong>รอ:</strong> วันแดง</div></div>
+<div class="tk wait"><div class="tkhead"><span class="tkr">NFLX <span class="px">63.07</span></span><span class="lots">⏳ รอ</span></div><div class="why">ราคาใกล้มูลค่า (ยังไม่ถูกชัด) · thesis watch · ปิดใกล้ไฮ</div></div>
+<div class="tk stop"><div class="tkhead"><span class="tkr">NVDA <span class="px">141.44</span></span><span class="lots">🔴 หยุดเติม · ไม่ขาย</span></div><div class="why">0.61x FV ฐาน · วุฒิสภาขยายการสอบ 17 ธ.ค. · <strong>รอ:</strong> ผลสอบบอร์ดสะอาด + แก้จุดอ่อนการควบคุมภายใน</div></div>
+<div class="tk wait"><div class="tkhead"><span class="tkr">SCHG <span class="px">33.53</span></span><span class="lots">⏳ บันไดขั้น 1/3</span></div><div class="why">ใต้ MA200 แค่ 0.2% · <strong>ขั้น 2:</strong> 30.25 (−9.8%)</div></div>
   </div>
 </section>
 
@@ -234,9 +233,9 @@
   <h2>📰 3 เรื่องที่ต้องรู้</h2>
   <div class="rule"></div>
   <ol>
-    <li><strong>หุ้นชิปเด้งแรง</strong> — 16 ธ.ค. มีรายงานว่าทรัมป์บอกสีจิ้นผิงว่าพร้อมขายชิปให้จีนมากขึ้น (S&amp;P +1.2% · Nasdaq +1.5%) · สาเหตุของแท่ง 17 ธ.ค. หาข่าวยืนยันไม่เจอ · MRVL ขึ้นจน 1.90 เท่าของมูลค่าฐาน · ASML 2.41 เท่า</li>
-    <li><strong>ทั้งกระดานติดห้ามไล่</strong> — 34 จาก 41 ตัวปิดแท่งเขียวใกล้ไฮของวัน · ตัวที่รอบก่อนได้ไม้หลุดป้ายเอง ไม่ใช่เพราะธุรกิจแย่ลง แต่เพราะ Yuri ไม่ซื้อวันเขียววิ่ง</li>
-    <li><strong>PFE ร่วง 7%</strong> — ไกด์ปี 2027 รายได้ 58–61bn ต่ำกว่าปีนี้ · กำไรต่อหุ้นต่ำกว่าคาด · สิทธิบัตรหมดกระทบ ~5bn · conviction LOW อยู่แล้ว = ไม่ซื้อ แม้ปันผล ~6.6% · NVDA ยังไม่มีข่าวใหม่ คงธงพัง</li>
+    <li><strong>ตลาดขึ้นต่อ</strong> (17→21 ธ.ค.) — ขึ้น 31 จาก 41 ตัว · ค่ากลาง +1.3% · CRWD +6.2% · PANW +5.9% · MSFT +4.5% · NFLX +4.3% · GOOGL +3.7% · S&amp;P 500 ศุกร์ 18 ธ.ค. +1.46% (ยังต่ำกว่าไฮ ต.ค. 6.6%) · VOO กลับมาแตะ MA200</li>
+    <li><strong>ห้ามไล่ลดลง</strong> — แท่ง 21 ธ.ค. ส่วนใหญ่ "ขึ้นแต่คาย" · VICI ที่รอไว้จึงหลุดยามได้ไม้</li>
+    <li><strong>NVDA: วุฒิสภาขยายการสอบ</strong> (17 ธ.ค.) เรื่องส่งออกชิปและการกำกับดูแลของบอร์ด · ขอคำตอบภายใน 31 ธ.ค. · ผลสอบของบอร์ดยังไม่ออก → คงธงพัง</li>
   </ol>
 </section>
 
@@ -244,67 +243,65 @@
   <h2>🎯 ตัวที่น่าจับตา</h2>
   <div class="rule"></div>
   <div class="tickets">
-<div class="tk"><div class="tkhead"><span class="tkr">🇹🇭 ตลาดไทย</span><span class="lots b-wait">SETHD 5.93%</span></div><div class="why">SET ผ่านแล้ว · yield ขาดอีก 0.07pp (ใกล้สุดตั้งแต่ตั้งยาม) · <strong>ซื้อเมื่อ:</strong> SETHD ≥6% (≈ SET ~1,424 · −1.2%)</div></div>
-<div class="tk"><div class="tkhead"><span class="tkr">VICI</span><span class="lots b-wait">รอแท่งไม่วิ่ง</span></div><div class="why">ถูกแบบทน 33% · <strong>ซื้อเมื่อ:</strong> วันแดง/เปิดย่อ → เลนปันผลเปิด</div></div>
-<div class="tk"><div class="tkhead"><span class="tkr">SCHG</span><span class="lots b-wait">บันไดขั้น 1/3</span></div><div class="why"><strong>ขั้น 2:</strong> 30.25 (−7.4%) · ซื้อวันแดง ไม่ใช่วันเด้ง</div></div>
+<div class="tk"><div class="tkhead"><span class="tkr">🇹🇭 ตลาดไทย</span><span class="lots b-wait">SETHD 5.86%</span></div><div class="why">SET ผ่าน · yield ขาด 0.14pp · <strong>ซื้อเมื่อ:</strong> SETHD ≥6% (≈ SET ~1,421 · −2.3%)</div></div>
+<div class="tk"><div class="tkhead"><span class="tkr">UNH</span><span class="lots b-wait">ใกล้มูลค่า</span></div><div class="why">0.85x FV ฐาน แต่พลิกได้ ±1pp · <strong>ซื้อเมื่อ:</strong> วันแดง + ถูกแบบทน</div></div>
+<div class="tk"><div class="tkhead"><span class="tkr">SCHG</span><span class="lots b-wait">บันไดขั้น 1/3</span></div><div class="why"><strong>ขั้น 2:</strong> 30.25 (−9.8%) · ซื้อวันแดง ไม่ใช่วันเด้ง</div></div>
   </div>
 </section>
 
 <section>
   <h2>🇹🇭 หุ้นไทย: ⛔ ปิด</h2>
   <div class="rule"></div>
-  <p>SET <strong>1,441.21</strong> ✅ (เป้า ≤1,500) · SETHD ~<strong>5.93%</strong> ❌ (เป้า ≥6.0%) · spread เหนือพันธบัตร 3.64pp · ต้องผ่าน<strong>ทั้งสองข้อ</strong> → ซื้อได้: <strong>ไม่มี</strong> · 🔔 เข้าโซน: <strong>PTTEP 139</strong> (ผ่านเกณฑ์รายตัวแล้ว รอแต่ตลาด · ครึ่งไม้ถ้ายามเปิด) · <strong>BBL 177.5</strong> (แพงกว่ามูลค่า 14% · ยืนใกล้ไฮ 5 ปี) · ใกล้โซน: PTT 37.6 (1.6%) · KTB 42.5 (1.7%) · KBANK 243 (2.5%)</p>
+  <p>SET <strong>1,454.66</strong> ✅ (เป้า ≤1,500) · SETHD ~<strong>5.86%</strong> ❌ (เป้า ≥6.0%) · spread เหนือพันธบัตร 3.57pp · ต้องผ่าน<strong>ทั้งสองข้อ</strong> → ซื้อได้: <strong>ไม่มี</strong> · 🔔 เข้าโซน: <strong>PTTEP 142</strong> (ราคาใกล้มูลค่า · ห้ามไล่วันนี้) · <strong>BBL 183.5</strong> (แพงกว่ามูลค่า 17%) · ใกล้โซน: PTT 38.2 (3.2%) · KTB 43.6 (4.3%) · KBANK 248 (4.6%)</p>
   <p class="hint">ตัวถูกที่รอยามตลาดอยู่: SPALI (ถูกกว่ามูลค่า 17% แบบทน · วันนี้ติดห้ามไล่) · SCB ยืนยัน HIGH แต่คะแนนปันผล 61 → ยามลดเหลือ MED (ห้ามไม้ใหญ่)</p>
 </section>
 
 <section>
   <h2>🧭 ETF</h2>
   <div class="rule"></div>
-  <p>VOO −2.0% ใต้ MA200 (RSI 45) · SCHG −2.7% ใต้ MA200 (RSI 52) · SCHD +3.5% ไม่ใช่โซนย่อ</p>
-  <p>🪜 <strong>บันไดเติม ETF</strong>: VOO ลงไม่เยอะ (2.0% น้อยกว่า 75% ของ SCHG 2.7%) → <strong>SCHG ถึงขั้น 1 จาก 3</strong> · ขั้น 2 = 30.25 (−7.4%) · ขั้น 3 = 25.93 · ขั้นละ 1 ส่วน เก็บเงินสดสำรองอย่างน้อยครึ่ง · ซื้อวันแดง/เปิดย่อ</p>
+  <p>VOO −0.0% ใต้ MA200 (RSI 48) · SCHG −0.2% ใต้ MA200 (RSI 51) · SCHD +4.9% ไม่ใช่โซนย่อ</p>
+  <p>🪜 <strong>บันไดเติม ETF</strong>: VOO ลงไม่เยอะ (0.0% น้อยกว่า 75% ของ SCHG 0.2%) → <strong>SCHG ถึงขั้น 1 จาก 3</strong> (แค่เส้นยาแดง) · ขั้น 2 = 30.25 (−9.8%) · ขั้น 3 = 25.93 · ขั้นละ 1 ส่วน เก็บเงินสดสำรองอย่างน้อยครึ่ง · ซื้อวันแดง/เปิดย่อ</p>
   <div class="call warn">⚠️ หุ้นรวม <strong>92.0%</strong> (ETF 68.7% + รายตัว 23.3%) · dry powder 9.8% · SCHG/VOO/SCHD ทับกัน<strong>และทับกับ MSFT/NVDA/GOOGL/META/AMZN ที่ถือรายตัว</strong> → เติม = ได้ชื่อเดิมรอบที่สาม ไม่ใช่การกระจาย</div>
 </section>
 
 <details><summary>📋 รายละเอียด — ขนาดไม้ · มูลค่า · ตารางเต็ม 41 ตัว · thesis · เรื่องรอตัดสิน</summary><div>
   <h3>🛒 ขนาดไม้</h3>
   <ul class="tight">
-    <li><strong>MELI</strong>: ×0.32 ของไม้ปกติ — thesis watch ×0.5 · แพงกว่า FV ฐานแต่ใต้เพดาน +10pp ×0.75 · ห้องเพดาน ×0.84 → Yuri: ข้าม</li>
-    <li><strong>เลนปันผล</strong>: ไม่มีตัวผ่าน — VICI ติดห้ามไล่ · O ราคาใกล้มูลค่า (ยังไม่ถูกชัด) + ห้ามไล่</li>
-    <li><strong>NVDA</strong>: Score สูงสุดในกระดาน (78.1) แต่ thesis broken → ไม่มีไม้</li>
+    <li><strong>VICI</strong> (เลนปันผล · ก้ำกึ่ง): ×0.46 ของไม้ปกติ — conviction MED ×0.75 · Q 72 ต่ำกว่า 75 ×0.75 · ห้องเพดาน ×0.81 → <strong>คำแนะนำรอบนี้</strong></li>
+    <li><strong>GOOGL</strong>: ×0.29 ของไม้ปกติ — thesis watch ×0.5 · แพงกว่า FV ฐานแต่ใต้เพดาน +10pp ×0.75 · ห้องเพดาน ×0.78 → Yuri: ข้าม</li>
+    <li><strong>NVDA</strong>: Score สูงสุดในกระดาน (77.6) แต่ thesis broken → ไม่มีไม้</li>
     <li>งบเดือน ธ.ค. เหลือ 3 ไม้</li>
   </ul>
   <h3>🗳️ เรื่องรอนายท่านตัดสิน</h3>
   <ul class="tight">
-    <li><strong>เลนปันผลในรอบที่ Yuri ข้าม 🟢 เอง</strong>: กติกานับ 🟢 ที่แพงว่า "มีดีลแล้ว" → VICI เป็นแค่ตัวเทียบ · ควรนับเฉพาะ 🟢 ที่ถูกกว่ามูลค่าไหม</li>
-    <li><strong>NVDA</strong>: เงื่อนไขปลดธง = ผลสอบบอร์ดสะอาด + แก้จุดอ่อนการควบคุมภายใน · มีการสอบของรัฐบาลซ้อนอยู่</li>
-    <li><strong>fed_window</strong>: ยังไม่ได้ตัดสินว่าเปิดกี่วันก่อน FOMC · <strong>MRVL / CRWD</strong>: ธง watch กลับเป็น intact ได้</li>
+    <li><strong>เลนปันผลในรอบที่ Yuri ข้าม 🟢 เอง</strong> (รอบนี้กระทบจริง): กติกานับ GOOGL ที่แพงว่า "มีดีลแล้ว" → VICI เป็นแค่ตัวเทียบ · ควรนับเฉพาะ 🟢 ที่ถูกกว่ามูลค่าไหม</li>
+    <li><strong>NVDA</strong>: เงื่อนไขปลดธง = ผลสอบบอร์ดสะอาด + แก้จุดอ่อนการควบคุมภายใน</li>
+    <li><strong>fed_window</strong> ยังไม่ได้ตัดสิน · <strong>risk_free</strong> หลัง Fed ขึ้นดอกเบี้ยยังไม่ปรับ · <strong>MRVL / CRWD</strong>: ธง watch กลับเป็น intact ได้</li>
   </ul>
   <h3>💎 มูลค่า</h3>
   <div class="scroller"><table>
     <thead><tr><th>หุ้น</th><th>FV ฐาน</th><th>+5pp</th><th>+10pp</th><th>Bull</th><th>ราคา</th><th>ราคา/FV</th></tr></thead>
     <tbody>
-      <tr><td>NVDA</td><td>232.92</td><td>287.21</td><td>313.36</td><td>375.99</td><td>137.77</td><td><strong>0.59x ถูกแบบทน</strong> (ธงพัง)</td></tr>
-      <tr><td>GOOGL</td><td>231.33</td><td>288.89</td><td>316.61</td><td>301.45</td><td>279.92</td><td>1.21x</td></tr>
-      <tr><td>MELI</td><td>1,090.72</td><td>1,494.89</td><td>1,692.85</td><td>2,555.84</td><td>1,445.32</td><td>1.33x</td></tr>
-      <tr><td>MSFT</td><td>329.19</td><td>411.71</td><td>451.45</td><td>424.64</td><td>439.20</td><td>1.33x</td></tr>
-      <tr><td>AVGO</td><td>235.79</td><td>291.44</td><td>318.24</td><td>384.90</td><td>389.05</td><td>1.65x</td></tr>
-      <tr><td>MRVL</td><td>93.11</td><td>116.97</td><td>128.46</td><td>155.90</td><td>176.69</td><td>1.90x</td></tr>
-      <tr><td>CAT</td><td>254.09</td><td>331.40</td><td>368.63</td><td>375.10</td><td>569.64</td><td>2.24x</td></tr>
-      <tr><td>ASML</td><td>578.28</td><td>695.21</td><td>751.52</td><td>767.30</td><td>1,396.20</td><td>2.41x</td></tr>
-      <tr><td>VICI</td><td>31.75</td><td>—</td><td>—</td><td>36.36</td><td>23.60</td><td>0.74x ถูกแบบทน</td></tr>
+      <tr><td>NVDA</td><td>232.92</td><td>287.21</td><td>313.36</td><td>375.99</td><td>141.44</td><td><strong>0.61x ถูกแบบทน</strong> (ธงพัง)</td></tr>
+      <tr><td>UNH</td><td>409.28</td><td>520.46</td><td>574.00</td><td>519.60</td><td>348.73</td><td>0.85x (พลิกได้)</td></tr>
+      <tr><td>NFLX</td><td>68.98</td><td>84.09</td><td>91.37</td><td>101.55</td><td>63.07</td><td>0.91x (พลิกได้)</td></tr>
+      <tr><td>GOOGL</td><td>231.33</td><td>288.89</td><td>316.61</td><td>301.45</td><td>290.16</td><td>1.25x</td></tr>
+      <tr><td>MELI</td><td>1,090.72</td><td>1,494.89</td><td>1,692.85</td><td>2,555.84</td><td>1,488.75</td><td>1.36x</td></tr>
+      <tr><td>VICI</td><td>31.75</td><td>—</td><td>—</td><td>36.36</td><td>23.52</td><td>0.74x ถูกแบบทน</td></tr>
     </tbody>
   </table></div>
-  <p class="hint">FV ฐานไม่เปลี่ยนจากรอบก่อน · ไม่มีตัวไหนห่างเกิน 3 เท่า · Price Map VICI: FV 31.75 · NAV 34.65 · <strong>ราคา 23.60</strong> · ไฮ 28.39 → โซนเก็บตามมูลค่า</p>
+  <p class="hint">FV ฐานไม่เปลี่ยนจากรอบก่อน · ไม่มีตัวไหนห่างเกิน 3 เท่า · Price Map VICI: FV 31.75 · NAV 34.65 · <strong>ราคา 23.52</strong> · ไฮ 28.39 → โซนเก็บตามมูลค่า · Q3 ยกไกด์ AFFO + อนุมัติซื้อหุ้นคืน</p>
   <h3>ตารางเต็ม</h3>
   <div class="scroller"><table>
 <thead><tr><th>หุ้น</th><th>ราคา</th><th>ซื้อไหม</th><th>เพราะ</th><th>Score</th><th>มูลค่า (MoS)</th><th>ทรงวัน</th></tr></thead>
-<tbody><tr><td>MELI</td><td>1,445.32</td><td>⚠️ engine ให้ไม้ · Yuri: ข้าม</td><td>×0.32 · 1.33x FV ฐาน · thesis watch</td><td>65.9</td><td>-25%</td><td>△ ขึ้นแต่คาย</td></tr><tr><td>MRK</td><td>137.89</td><td>🚫 ไม่ซื้อ</td><td>แพงกว่ามูลค่า 37%</td><td>44.0</td><td>-37%</td><td>△ ขึ้นแต่คาย</td></tr><tr><td>IIPR</td><td>43.96</td><td>🚫 ไม่ซื้อ</td><td>ใจไม่ถึง (conviction LOW)</td><td>34.9</td><td>+39%</td><td>△ ขึ้นแต่คาย</td></tr><tr><td>GOOGL</td><td>279.92</td><td>🚫 ไม่ซื้อ</td><td>แพงกว่ามูลค่า 17%</td><td>74.0</td><td>-17%</td><td>▲ วิ่งขึ้น ปิดใกล้ไฮ</td></tr><tr><td>CAT</td><td>569.64</td><td>🚫 ไม่ซื้อ</td><td>แพงกว่ามูลค่า 55%</td><td>67.2</td><td>-55%</td><td>▲ วิ่งขึ้น ปิดใกล้ไฮ</td></tr><tr><td>MSFT</td><td>439.20</td><td>🚫 ไม่ซื้อ</td><td>แพงกว่ามูลค่า 25%</td><td>64.0</td><td>-25%</td><td>▲ วิ่งขึ้น ปิดใกล้ไฮ</td></tr><tr><td>ASML</td><td>1,396.20</td><td>🚫 ไม่ซื้อ</td><td>แพงกว่ามูลค่า 59%</td><td>63.5</td><td>-59%</td><td>▲ วิ่งขึ้น ปิดใกล้ไฮ</td></tr><tr><td>NFLX</td><td>60.48</td><td>⏳ รอ</td><td>ราคาใกล้มูลค่า (ยังไม่ถูกชัด) · เพิ่งวิ่งขึ้น รอวันลง</td><td>62.0</td><td>+14% ⚠</td><td>▲ ปิดใกล้ไฮ</td></tr><tr><td>MRVL</td><td>176.69</td><td>🚫 ไม่ซื้อ</td><td>แพงกว่ามูลค่า 47%</td><td>60.3</td><td>-47%</td><td>▲ วิ่งขึ้น ปิดใกล้ไฮ</td></tr><tr><td>TSM</td><td>357.07</td><td>🚫 ไม่ซื้อ</td><td>แพงกว่ามูลค่า 19%</td><td>59.4</td><td>-19%</td><td>▲ วิ่งขึ้น ปิดใกล้ไฮ</td></tr><tr><td>UNH</td><td>349.16</td><td>⏳ รอ</td><td>ราคาใกล้มูลค่า (ยังไม่ถูกชัด) · เพิ่งวิ่งขึ้น รอวันลง</td><td>57.2</td><td>+17% ⚠</td><td>▲ ปิดใกล้ไฮ</td></tr><tr><td>AVGO</td><td>389.05</td><td>🚫 ไม่ซื้อ</td><td>แพงกว่ามูลค่า 39%</td><td>56.9</td><td>-39%</td><td>▲ วิ่งขึ้น ปิดใกล้ไฮ</td></tr><tr><td>COHR</td><td>287.37</td><td>🚫 ไม่ซื้อ</td><td>แพงกว่ามูลค่า 55%</td><td>55.4</td><td>-55%</td><td>▲ วิ่งขึ้น ปิดใกล้ไฮ</td></tr><tr><td>JPM</td><td>300.90</td><td>🚫 ไม่ซื้อ</td><td>แพงกว่ามูลค่า 33%</td><td>53.9</td><td>-33%</td><td>▲ วิ่งขึ้น ปิดใกล้ไฮ</td></tr><tr><td>COST</td><td>1,019.70</td><td>🚫 ไม่ซื้อ</td><td>แพงกว่ามูลค่า 63% · ใกล้ไฮ</td><td>52.8</td><td>-63%</td><td>▲ ปิดใกล้ไฮ</td></tr><tr><td>V</td><td>423.64</td><td>🚫 ไม่ซื้อ</td><td>แพงกว่ามูลค่า 42% · ใกล้ไฮ</td><td>52.0</td><td>-42%</td><td>▲ ปิดใกล้ไฮ</td></tr><tr><td>JNJ</td><td>252.92</td><td>🚫 ไม่ซื้อ</td><td>แพงกว่ามูลค่า 52%</td><td>51.2</td><td>-52%</td><td>▽ ลงแต่เด้ง</td></tr><tr><td>MA</td><td>645.77</td><td>🚫 ไม่ซื้อ</td><td>แพงกว่ามูลค่า 37% · ใกล้ไฮ</td><td>51.1</td><td>-37%</td><td>▲ ปิดใกล้ไฮ</td></tr><tr><td>BLK</td><td>1,093.04</td><td>🚫 ไม่ซื้อ</td><td>แพงกว่ามูลค่า 20%</td><td>50.4</td><td>-20%</td><td>▲ ปิดใกล้ไฮ</td></tr><tr><td>MCD</td><td>279.68</td><td>🚫 ไม่ซื้อ</td><td>แพงกว่ามูลค่า 53%</td><td>50.0</td><td>-53%</td><td>▲ ปิดใกล้ไฮ</td></tr><tr><td>BRK-B</td><td>566.62</td><td>🚫 ไม่ซื้อ</td><td>แพงกว่ามูลค่า 32% · ใกล้ไฮ</td><td>49.9</td><td>-32%</td><td>▲ ปิดใกล้ไฮ</td></tr><tr><td>WMT</td><td>120.12</td><td>🚫 ไม่ซื้อ</td><td>ไม่มีมูลค่าที่เชื่อได้</td><td>49.6</td><td>—</td><td>▲ ปิดใกล้ไฮ</td></tr><tr><td>DE</td><td>613.52</td><td>🚫 ไม่ซื้อ</td><td>ไม่มีมูลค่าที่เชื่อได้</td><td>48.9</td><td>—</td><td>▲ ปิดใกล้ไฮ</td></tr><tr><td>AAPL</td><td>328.73</td><td>🚫 ไม่ซื้อ</td><td>แพงกว่ามูลค่า 58% · ใกล้ไฮ</td><td>48.8</td><td>-58%</td><td>▲ ปิดใกล้ไฮ</td></tr><tr><td>CRWD</td><td>241.10</td><td>🚫 ไม่ซื้อ</td><td>ไม่มีมูลค่าที่เชื่อได้</td><td>48.1</td><td>—</td><td>▲ ปิดใกล้ไฮ</td></tr><tr><td>PG</td><td>171.90</td><td>🚫 ไม่ซื้อ</td><td>แพงกว่ามูลค่า 42% · ใกล้ไฮ</td><td>48.0</td><td>-42%</td><td>▽ ลงแต่เด้ง</td></tr><tr><td>NEE</td><td>81.33</td><td>🚫 ไม่ซื้อ</td><td>ไม่มีมูลค่าที่เชื่อได้</td><td>47.9</td><td>—</td><td>▲ ปิดใกล้ไฮ</td></tr><tr><td>LLY</td><td>1,325.00</td><td>🚫 ไม่ซื้อ</td><td>แพงกว่ามูลค่า 47%</td><td>47.4</td><td>-47%</td><td>▽ ลงแต่เด้ง</td></tr><tr><td>RTX</td><td>196.59</td><td>🚫 ไม่ซื้อ</td><td>แพงกว่ามูลค่า 62%</td><td>47.3</td><td>-62%</td><td>▽ ลงแต่เด้ง</td></tr><tr><td>VICI</td><td>23.60</td><td>⏳ รอ</td><td>ถูกกว่ามูลค่า 33% · เพิ่งวิ่งขึ้น รอวันลง</td><td>46.8</td><td>+33%</td><td>▲ ปิดใกล้ไฮ</td></tr><tr><td>SNPS</td><td>474.32</td><td>🚫 ไม่ซื้อ</td><td>แพงกว่ามูลค่า 50%</td><td>46.7</td><td>-50%</td><td>▲ วิ่งขึ้น ปิดใกล้ไฮ</td></tr><tr><td>META</td><td>703.80</td><td>🚫 ไม่ซื้อ</td><td>แพงกว่ามูลค่า 19% · ใกล้ไฮ</td><td>46.0</td><td>-19% ⚠</td><td>▲ วิ่งขึ้น ปิดใกล้ไฮ</td></tr><tr><td>AMZN</td><td>259.43</td><td>🚫 ไม่ซื้อ</td><td>แพงกว่ามูลค่า 56% · ใกล้ไฮ</td><td>46.0</td><td>-56%</td><td>▲ วิ่งขึ้น ปิดใกล้ไฮ</td></tr><tr><td>ABBV</td><td>284.88</td><td>🚫 ไม่ซื้อ</td><td>แพงกว่ามูลค่า 61% · ใกล้ไฮ</td><td>45.5</td><td>-61%</td><td>▲ ปิดใกล้ไฮ</td></tr><tr><td>O</td><td>58.62</td><td>⏳ รอ</td><td>ราคาใกล้มูลค่า (ยังไม่ถูกชัด) · เพิ่งวิ่งขึ้น รอวันลง</td><td>43.8</td><td>+7% ⚠</td><td>▲ ปิดใกล้ไฮ</td></tr><tr><td>PANW</td><td>465.99</td><td>🚫 ไม่ซื้อ</td><td>ไม่มีมูลค่าที่เชื่อได้</td><td>42.3</td><td>—</td><td>▲ ปิดใกล้ไฮ</td></tr><tr><td>HCA</td><td>483.70</td><td>🚫 ไม่ซื้อ</td><td>แพงกว่ามูลค่า 13%</td><td>42.2</td><td>-13% ⚠</td><td>▲ ปิดใกล้ไฮ</td></tr><tr><td>MDLZ</td><td>62.62</td><td>🚫 ไม่ซื้อ</td><td>ไม่มีมูลค่าที่เชื่อได้</td><td>41.4</td><td>—</td><td>▲ ปิดใกล้ไฮ</td></tr><tr><td>NVO</td><td>40.21</td><td>🚫 ไม่ซื้อ</td><td>ใจไม่ถึง (conviction LOW)</td><td>41.0</td><td>+22%</td><td>▲ ปิดใกล้ไฮ</td></tr><tr><td>PFE</td><td>26.01</td><td>🚫 ไม่ซื้อ</td><td>ใจไม่ถึง (conviction LOW)</td><td>37.2</td><td>-14%</td><td>▲ ปิดใกล้ไฮ</td></tr><tr><td>NVDA</td><td>137.77</td><td>🔴 หยุดเติม · ไม่แนะนำขาย</td><td>thesis พัง (ธรรมาภิบาล) · 0.59x FV ฐาน</td><td>78.1</td><td>+69%</td><td>▲ วิ่งขึ้น ปิดใกล้ไฮ</td></tr></tbody>
+<tbody>
+<tr><td>GOOGL</td><td>290.16</td><td>⚠️ engine ให้ไม้ · Yuri: ข้าม</td><td>×0.29 · 1.25x FV ฐาน · thesis watch</td><td>72.5</td><td>-20%</td><td>△ ขึ้นแต่คาย</td></tr><tr><td>MRK</td><td>136.08</td><td>🚫 ไม่ซื้อ</td><td>แพงกว่ามูลค่า 36%</td><td>45.0</td><td>-36%</td><td>△ ขึ้นแต่คาย</td></tr><tr><td>CRWD</td><td>256.12</td><td>🚫 ไม่ซื้อ</td><td>ไม่มีมูลค่าที่เชื่อได้</td><td>43.8</td><td>—</td><td>△ ขึ้นแต่คาย</td></tr><tr><td>NVO</td><td>38.14</td><td>🚫 ไม่ซื้อ</td><td>ใจไม่ถึง (conviction LOW)</td><td>41.7</td><td>+29%</td><td>▼ ลง ปิดใกล้ก้น</td></tr><tr><td>MDLZ</td><td>62.71</td><td>🚫 ไม่ซื้อ</td><td>ไม่มีมูลค่าที่เชื่อได้</td><td>41.3</td><td>—</td><td>▽ ลงแต่เด้ง</td></tr><tr><td>IIPR</td><td>42.96</td><td>🚫 ไม่ซื้อ</td><td>ใจไม่ถึง (conviction LOW)</td><td>35.1</td><td>+42%</td><td>▼ ลง ปิดใกล้ก้น</td></tr><tr><td>CAT</td><td>581.44</td><td>🚫 ไม่ซื้อ</td><td>แพงกว่ามูลค่า 56%</td><td>66.6</td><td>-56%</td><td>▲ วิ่งขึ้น ปิดใกล้ไฮ</td></tr><tr><td>MELI</td><td>1,488.75</td><td>🚫 ไม่ซื้อ</td><td>แพงกว่ามูลค่า 27%</td><td>65.4</td><td>-27%</td><td>▲ วิ่งขึ้น ปิดใกล้ไฮ</td></tr><tr><td>ASML</td><td>1,408.56</td><td>🚫 ไม่ซื้อ</td><td>แพงกว่ามูลค่า 59%</td><td>63.0</td><td>-59%</td><td>▽ ลงแต่เด้ง</td></tr><tr><td>NFLX</td><td>63.07</td><td>⏳ รอ</td><td>ราคาใกล้มูลค่า (ยังไม่ถูกชัด) · เพิ่งวิ่งขึ้น รอวันลง</td><td>61.3</td><td>+9% ⚠</td><td>▲ ปิดใกล้ไฮ</td></tr><tr><td>MSFT</td><td>458.76</td><td>🚫 ไม่ซื้อ</td><td>แพงกว่ามูลค่า 28%</td><td>60.7</td><td>-28%</td><td>△ ขึ้นแต่คาย</td></tr><tr><td>MRVL</td><td>174.90</td><td>🚫 ไม่ซื้อ</td><td>แพงกว่ามูลค่า 47%</td><td>60.6</td><td>-47%</td><td>▽ ลงแต่เด้ง</td></tr><tr><td>TSM</td><td>358.04</td><td>🚫 ไม่ซื้อ</td><td>แพงกว่ามูลค่า 19%</td><td>59.3</td><td>-19%</td><td>△ ขึ้นแต่คาย</td></tr><tr><td>UNH</td><td>348.73</td><td>⏳ รอ</td><td>ราคาใกล้มูลค่า (ยังไม่ถูกชัด) · เพิ่งวิ่งขึ้น รอวันลง</td><td>57.2</td><td>+17% ⚠</td><td>▲ ปิดใกล้ไฮ</td></tr><tr><td>COHR</td><td>284.54</td><td>🚫 ไม่ซื้อ</td><td>แพงกว่ามูลค่า 55%</td><td>55.5</td><td>-55%</td><td>▼ ลง ปิดใกล้ก้น</td></tr><tr><td>AVGO</td><td>399.79</td><td>🚫 ไม่ซื้อ</td><td>แพงกว่ามูลค่า 41%</td><td>55.0</td><td>-41%</td><td>▲ ปิดใกล้ไฮ</td></tr><tr><td>COST</td><td>1,030.56</td><td>🚫 ไม่ซื้อ</td><td>แพงกว่ามูลค่า 63% · ใกล้ไฮ</td><td>52.6</td><td>-63%</td><td>▼ ลง ปิดใกล้ก้น</td></tr><tr><td>JPM</td><td>305.93</td><td>🚫 ไม่ซื้อ</td><td>แพงกว่ามูลค่า 34%</td><td>52.6</td><td>-34%</td><td>▲ ปิดใกล้ไฮ</td></tr><tr><td>V</td><td>432.70</td><td>🚫 ไม่ซื้อ</td><td>แพงกว่ามูลค่า 43% · ใกล้ไฮ</td><td>51.7</td><td>-43%</td><td>▲ ปิดใกล้ไฮ</td></tr><tr><td>MA</td><td>658.99</td><td>🚫 ไม่ซื้อ</td><td>แพงกว่ามูลค่า 38% · ใกล้ไฮ</td><td>50.8</td><td>-38%</td><td>△ ขึ้นแต่คาย</td></tr><tr><td>JNJ</td><td>254.43</td><td>🚫 ไม่ซื้อ</td><td>แพงกว่ามูลค่า 52%</td><td>50.7</td><td>-52%</td><td>△ ขึ้นแต่คาย</td></tr><tr><td>BRK-B</td><td>577.74</td><td>🚫 ไม่ซื้อ</td><td>แพงกว่ามูลค่า 34% · ใกล้ไฮ</td><td>49.6</td><td>-34%</td><td>△ ขึ้นแต่คาย</td></tr><tr><td>MCD</td><td>281.54</td><td>🚫 ไม่ซื้อ</td><td>แพงกว่ามูลค่า 53%</td><td>49.5</td><td>-53%</td><td>▼ ลง ปิดใกล้ก้น</td></tr><tr><td>BLK</td><td>1,117.80</td><td>🚫 ไม่ซื้อ</td><td>แพงกว่ามูลค่า 22% · ใกล้ไฮ</td><td>48.9</td><td>-22%</td><td>▲ วิ่งขึ้น ปิดใกล้ไฮ</td></tr><tr><td>WMT</td><td>121.66</td><td>🚫 ไม่ซื้อ</td><td>ไม่มีมูลค่าที่เชื่อได้</td><td>48.9</td><td>—</td><td>▽ ลงแต่เด้ง</td></tr><tr><td>AAPL</td><td>342.01</td><td>🚫 ไม่ซื้อ</td><td>แพงกว่ามูลค่า 60% · ใกล้ไฮ</td><td>48.2</td><td>-60%</td><td>▲ ปิดใกล้ไฮ</td></tr><tr><td>LLY</td><td>1,314.47</td><td>🚫 ไม่ซื้อ</td><td>แพงกว่ามูลค่า 47%</td><td>48.0</td><td>-47%</td><td>▽ ลงแต่เด้ง</td></tr><tr><td>PG</td><td>173.06</td><td>🚫 ไม่ซื้อ</td><td>แพงกว่ามูลค่า 43% · ใกล้ไฮ</td><td>47.9</td><td>-43%</td><td>▼ ลง ปิดใกล้ก้น</td></tr><tr><td>DE</td><td>627.04</td><td>🚫 ไม่ซื้อ</td><td>ไม่มีมูลค่าที่เชื่อได้</td><td>47.3</td><td>—</td><td>△ ขึ้นแต่คาย</td></tr><tr><td>NEE</td><td>82.23</td><td>🚫 ไม่ซื้อ</td><td>ไม่มีมูลค่าที่เชื่อได้</td><td>47.1</td><td>—</td><td>▽ ลงแต่เด้ง</td></tr><tr><td>VICI</td><td>23.52</td><td>✅ ไม้ก้ำกึ่ง (เลนปันผล)</td><td>×0.46 · ถูกแบบทน 33% · Q 72 MED</td><td>47.0</td><td>+33%</td><td>△ ขึ้นแต่คาย</td></tr><tr><td>SNPS</td><td>472.57</td><td>🚫 ไม่ซื้อ</td><td>แพงกว่ามูลค่า 50%</td><td>47.0</td><td>-50%</td><td>▼ ลง ปิดใกล้ก้น</td></tr><tr><td>META</td><td>722.49</td><td>🚫 ไม่ซื้อ</td><td>แพงกว่ามูลค่า 21% · ใกล้ไฮ</td><td>45.7</td><td>-21% ⚠</td><td>△ ขึ้นแต่คาย</td></tr><tr><td>AMZN</td><td>269.62</td><td>🚫 ไม่ซื้อ</td><td>แพงกว่ามูลค่า 57% · ใกล้ไฮ</td><td>45.5</td><td>-57%</td><td>▲ วิ่งขึ้น ปิดใกล้ไฮ</td></tr><tr><td>ABBV</td><td>287.33</td><td>🚫 ไม่ซื้อ</td><td>แพงกว่ามูลค่า 61% · ใกล้ไฮ</td><td>45.4</td><td>-61%</td><td>▲ ปิดใกล้ไฮ</td></tr><tr><td>RTX</td><td>205.41</td><td>🚫 ไม่ซื้อ</td><td>แพงกว่ามูลค่า 63% · ใกล้ไฮ</td><td>44.8</td><td>-63%</td><td>▲ ปิดใกล้ไฮ</td></tr><tr><td>O</td><td>58.23</td><td>⏳ รอ</td><td>ราคาใกล้มูลค่า (ยังไม่ถูกชัด) · เพิ่งวิ่งขึ้น รอวันลง</td><td>44.2</td><td>+8% ⚠</td><td>▲ ปิดใกล้ไฮ</td></tr><tr><td>PANW</td><td>493.26</td><td>🚫 ไม่ซื้อ</td><td>ไม่มีมูลค่าที่เชื่อได้</td><td>42.1</td><td>—</td><td>△ ขึ้นแต่คาย</td></tr><tr><td>HCA</td><td>492.43</td><td>🚫 ไม่ซื้อ</td><td>แพงกว่ามูลค่า 14%</td><td>41.0</td><td>-14% ⚠</td><td>▲ ปิดใกล้ไฮ</td></tr><tr><td>PFE</td><td>26.11</td><td>🚫 ไม่ซื้อ</td><td>ใจไม่ถึง (conviction LOW)</td><td>37.0</td><td>-14%</td><td>▲ ปิดใกล้ไฮ</td></tr><tr><td>NVDA</td><td>141.44</td><td>🔴 หยุดเติม · ไม่แนะนำขาย</td><td>thesis พัง (ธรรมาภิบาล) · 0.61x FV ฐาน</td><td>77.6</td><td>+65%</td><td>△ ขึ้นแต่คาย</td></tr></tbody>
 </table></div>
   <h3>Thesis</h3>
   <ul class="tight">
-    <li><strong>NVDA (broken)</strong>: ไม่มีผลสอบใหม่ · SEC/DOJ สอบ · ความเสี่ยงค่าปรับเรื่องส่งออก</li>
-    <li><strong>MELI (watch)</strong>: งบ Q3 รายได้ชนะคาด กำไรพลาด · กำไร 9 เดือน −7% ทั้งที่รายได้ +48% · หุ้นเด้งตามตลาด ไม่มีข่าวบริษัท</li>
-    <li><strong>PFE (watch · LOW)</strong>: ไกด์ 2027 ต่ำกว่า 2026 → คงธง</li>
+    <li><strong>NVDA (broken)</strong>: ผลสอบบอร์ดยังไม่ออก · วุฒิสภาขยายการสอบ · SEC/DOJ · จุดอ่อนการควบคุมภายใน</li>
+    <li><strong>GOOGL (watch)</strong>: FCF ติดลบจาก capex · ทำก้น 52 สัปดาห์ 11 ธ.ค. แล้วเด้ง</li>
+    <li><strong>MELI / MRVL / CRWD / SNPS / META / MCD / NFLX (watch)</strong>: ไม่มีข่าวใหม่ที่เปลี่ยนธง</li>
     <li>งบใกล้ (≤10 วัน): ไม่มี</li>
   </ul>
   <p class="hint">ข้อมูล: yfinance 41/41 + 3 ETF · ไม่ค้าง · ไทย 31/31 + ^SET.BK · Trade Input: ไม่มีรายการใหม่ · ข้อมูลถือครองล่าสุด 30 ต.ค. 2026</p>
@@ -312,7 +309,7 @@
 
 <footer>
   <p><strong>เครื่องมือช่วยคิด — decision สุดท้ายของนายท่านครับ</strong> · ไม่ใช่คำแนะนำการลงทุน</p>
-  <p class="hint src">ข่าว: TIKR / TradingKey / Motley Fool (ชิป 16 ธ.ค. · PFE) · TheNextWeb / SCMP / SEC (NVDA) · Newsquawk / Admiral Markets (MELI) · ราคา yfinance · SET จาก ^SET.BK</p>
+  <p class="hint src">ข่าว: Ringside (S&amp;P 18 ธ.ค.) · Let's Data Science / Bloomberg Law / EconoTimes (NVDA) · Finviz / BusinessWire (VICI) · FinanceFeeds (GOOGL) · ราคา yfinance · SET จาก ^SET.BK</p>
 </footer>
 </div>
 
